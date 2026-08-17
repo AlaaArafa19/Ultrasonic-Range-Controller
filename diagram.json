@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "author": "Alaa Mohammed",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-pi-pico",
+      "id": "pico",
+      "top": 121.65,
+      "left": -25.2,
+      "attrs": { "env": "micropython-20260406-v1.28.0" }
+    },
+    { "type": "wokwi-hc-sr04", "id": "ultrasonic1", "top": -36.9, "left": 34.3, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 75.5, "left": 182.2, "attrs": {} }
+  ],
+  "connections": [
+    [ "pot1:VCC", "pico:3V3", "red", [ "v0" ] ],
+    [ "ultrasonic1:VCC", "pico:VBUS", "red", [ "v0" ] ],
+    [ "ultrasonic1:GND", "pico:GND.8", "black", [ "v0" ] ],
+    [ "ultrasonic1:TRIG", "pico:GP2", "violet", [ "v48", "h-154", "v57.6" ] ],
+    [ "ultrasonic1:ECHO", "pico:GP3", "purple", [ "v57.6", "h-183.2", "v57.6" ] ],
+    [ "pot1:GND", "pico:GND.8", "black", [ "v0" ] ],
+    [ "pot1:SIG", "pico:GP26", "blue", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
