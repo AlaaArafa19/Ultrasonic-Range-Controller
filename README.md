@@ -3,7 +3,10 @@
 ## 📝 Description
 An embedded distance measurement system built with **MicroPython** on a **Raspberry Pi Pico**. The system utilizes an **HC-SR04 Ultrasonic Sensor** to calculate real-time distances based on sound wave travel time, alongside a **Potentiometer** for dynamic parameter threshold tuning.
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> 350b16355abba22671e6a829a29b9ee30762a2f6
 ## 🛠️ Components & Technologies
 - **Microcontroller:** Raspberry Pi Pico
 - **Language:** MicroPython
